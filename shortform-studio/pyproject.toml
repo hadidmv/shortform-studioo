@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "shortform-studio"
+version = "0.1.0"
+description = "A lightweight, open-source toolkit for planning short-form videos."
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [{name = "Hadi Idelbi"}]
+keywords = ["creator-tools", "video", "short-form", "content-planning", "cli"]
+classifiers = ["Programming Language :: Python :: 3", "License :: OSI Approved :: MIT License"]
+
+[project.scripts]
+shortform-studio = "shortform_studio.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["shortform_studio*"]
